@@ -15,8 +15,8 @@ This project explores why employees leave an organization and what factors are m
 ├── README.md
 ├── INSIGHTS.docx          # Full written insights report
 ├── data cleaning.sql      # Table setup, cleaning checks, and analysis queries
-├── HR ANALYTICS.pbix      # Power BI source file
-└── HR ANALYTICS.pdf       # Static export of the dashboard
+├── HRDASH.pbix            # Power BI source file
+└── HRDASH.pdf             # Static export of the dashboard
 
 ## 🧮 SQL
 
@@ -52,8 +52,6 @@ All table setup, data quality checks (nulls, duplicates, category validation), a
 
 ## 💡 Key Insights
 
-See [INSIGHTS.docx](./INSIGHTS.docx) for the full write-up. Headline findings:
-
 - Employees working overtime leave at a much higher rate than those who don't.
 - Attrition skews heavily toward lower income bands.
 - Sales Representatives and Laboratory Technicians have the highest attrition by job role.
@@ -61,9 +59,7 @@ See [INSIGHTS.docx](./INSIGHTS.docx) for the full write-up. Headline findings:
 
 ## 🚀 How It Was Built
 
-1. **Data Cleaning (SQL)** — created the schema, checked for nulls and duplicates, validated categorical values, and ran exploratory queries to confirm attrition patterns ahead of dashboard design. See [`data cleaning.sql`](./data%20cleaning.sql).
-2. **Dashboard Build (Power BI)** — built KPI cards, bar charts, and comparison visuals, with DAX measures for attrition rate and average tenure. See [`HR ANALYTICS.pbix`](./HR%20ANALYTICS.pbix) and the [PDF export](./HR%20ANALYTICS.pdf).
+1. **Data Cleaning (SQL)** — created the schema, checked for nulls and duplicates, validated categorical values, and ran exploratory queries to confirm attrition patterns ahead of dashboard design.
+2. **Dashboard Build (Power BI)** — built KPI cards, bar charts, and comparison visuals, with DAX measures for attrition rate and average tenure. 
 
-## 📬 Connect
 
-Feel free to reach out if you have questions or feedback on this project.
